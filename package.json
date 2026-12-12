@@ -6,8 +6,8 @@
     "watch": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
   },
   "devDependencies": {
-    "@fontsource/bitter": "^5.1.0",
-    "@fontsource/lexend": "^5.1.0",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/work-sans": "^5.3.1",
     "tailwindcss": "^3.4.17"
   }
 }

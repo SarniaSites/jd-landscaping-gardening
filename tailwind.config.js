@@ -1,22 +1,23 @@
-/** @type {import('tailwindcss').Config} */
+/** JD Landscaping & Gardening: colours sampled from the logo (_fb-pack/images/profile.jpg) and banner (cover.jpg). */
 module.exports = {
   content: ['./*.html', './assets/js/*.js'],
   theme: {
     extend: {
       colors: {
-        // Every colour sampled from the client's own logo (profile.jpg) or Facebook banner (cover.jpg)
-        ink: { DEFAULT: '#111915', 2: '#1a2520' }, // logo background black, tinted toward the leaf green
-        leaf: { DEFAULT: '#9fe6cb', deep: '#1e6a52' }, // ACTION colour: logo leaves (#9ce4cc / #a8f0d8); deep = darkened for links on light
-        sage: '#596c64',   // banner, darkest misty green (#596c64): muted text and lines
-        mist: '#dfeae3',   // banner mist (#cce3d6) lifted: alternate section ground
-        paper: '#f4f6f1',  // banner highlight (#f6f8f6) warmed: main ground
-        stone: '#8f9391',  // logo mountains grey: hairlines and borders on dark
+        ink: { DEFAULT: '#16201b', 2: '#1f2b25', 3: '#2b3832' }, // logo background black (#000), tinted toward the leaf green
+        pine: { DEFAULT: '#2a6e56', dark: '#215846' },           // ACTION: the logo leaf (#a8f4d6) darkened until white text passes 4.5:1. Call, quote, links
+        leaf: '#a8f4d6',                                         // logo leaves: accents on dark grounds, the action fill on dark sections
+        mist: '#e3ece6',                                         // banner mist (#cce3d6) lifted: hero and alternate ground
+        paper: '#f5f7f3',                                        // banner highlight (#f6f8f6), warmed: main ground
+        sage: '#53655d',                                         // banner deep green (#596c64), nudged for 4.5:1 on paper: muted text
+        fern: '#799996',                                         // banner mid green (#799996): drawn lines, ridge line
+        stone: '#9a9e9b',                                        // logo mountain grey (#989898): hairlines on dark
       },
       fontFamily: {
-        display: ['Lexend', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        body: ['Bitter', 'Georgia', 'serif'],
+        display: ['"Big Shoulders Display"', 'Arial Narrow', 'sans-serif'],
+        body: ['"Work Sans"', 'system-ui', 'sans-serif'],
       },
-      maxWidth: { wrap: '1220px' },
+      maxWidth: { wrap: '1240px' },
     },
   },
   plugins: [],
